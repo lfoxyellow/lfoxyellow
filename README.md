@@ -1,4 +1,4 @@
-## Hi there 👋
+## how strange it is to be anything at all
 
 <!--
 **lfoxyellow/lfoxyellow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
