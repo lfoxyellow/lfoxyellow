@@ -1,6 +1,6 @@
 <img src="meidollarman.gif" width=300> 
 <br />
-<strong> {color: #F5A4CD;} hi hi hi hi hi hi hi </strong>
+<strong type="text/css"> hi hi hi hi hi hi hi </strong>
 <br />
 <b> some of my favorite musical artists: </b> <br />
 Black Country New Road, Geese, Wednesday, Radiohead, Elliott Smith, Cameron Winter,<br /> Neutral Milk Hotel, Car Seat Headrest, The Strokes, Black Midi, The Microphones
