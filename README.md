@@ -1,10 +1,8 @@
 ## anything your heart desires
                                
 
-<em> welcome to genesis website world!!!! ☺☺☺ </em>. <img src="meidollarman.gif" width=300> 
-<br />
-<br />
-<br />
+<em> welcome to genesis website world!!!! ☺☺☺ </em>.<br />
+<img src="meidollarman.gif" width=300> 
 <br />
 <br />
 <b> some of my favorite musical artists: </b> <br />
