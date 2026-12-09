@@ -1,7 +1,6 @@
 <img src="meidollarman.gif" width=200> <a href="https://github.com/kittinan/spotify-github-profile">
     <img width="200" src="https://spotify-github-profile.kittinanx.com/api/view?uid=18hxfpju06x4t2f821w172ekf&cover_image=true&theme=default&show_offline=false&background_color=bbdaa9&interchange=false&profanity=false&hide_remaster=false&bar_color=ffa4cf&bar_color_cover=true">
-  </a>
-</p> <img src="beautifulmay.gif" width=200>
+  </a> <img src="beautifulmay.gif" width=200>
 
 <br />
 <em> <strong> i love music! ♫ </strong>   </em>
