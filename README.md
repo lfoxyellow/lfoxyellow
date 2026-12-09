@@ -1,7 +1,7 @@
-## anything your heart desires
+## <em> welcome to genesis website world!!!! ☺☺☺ </em>
                                
 
-<em> welcome to genesis website world!!!! ☺☺☺ </em>.<br />
+<br />
 <img src="meidollarman.gif" width=300> 
 <br />
 <br />
