@@ -1,7 +1,8 @@
 ## anything your heart desires
                                
 
-<img src="meidollarman.gif" width=400> <em> welcome to genesis website world!!!! ☺☺☺ </em>.
+<img src="meidollarman.gif" width=300> <em> welcome to genesis website world!!!! ☺☺☺ </em>.
+<br />
 <b> some of my favorite musical artists: </b> <br />
 Black Country New Road, Geese, Wednesday, Radiohead, Elliott Smith, Cameron Winter,<br /> Neutral Milk Hotel, Car Seat Headrest, The Strokes, Black Midi, The Microphones
 <br /> <img src="images/speakersheadphones.png" width="200" />
