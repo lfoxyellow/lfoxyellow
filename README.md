@@ -1,6 +1,6 @@
 <img src="meidollarman.gif" width=300> 
 <br />
-<strong type="css" {color: #FABADB}>  hi </strong>
+<em> <strong> i love music! ♫ </strong>   </em>
 <br />
 <b> some of my favorite musical artists: </b> <br />
 Black Country New Road, Geese, Wednesday, Radiohead, Elliott Smith, Cameron Winter,<br /> Neutral Milk Hotel, Car Seat Headrest, The Strokes, Black Midi, The Microphones
