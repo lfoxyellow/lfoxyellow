@@ -1,4 +1,3 @@
-##
 <img src="meidollarman.gif" width=300> 
 <br />
 <style type="text/css"> strong {color: #F5A4CD;} </style>
