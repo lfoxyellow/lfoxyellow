@@ -2,6 +2,7 @@
                                
 <br />
 <img src="meidollarman.gif" width=300> 
+<br />
 <b> some of my favorite musical artists: </b> <br />
 Black Country New Road, Geese, Wednesday, Radiohead, Elliott Smith, Cameron Winter,<br /> Neutral Milk Hotel, Car Seat Headrest, The Strokes, Black Midi, The Microphones
 <br /> <br /> <img src="images/speakersheadphones.png" width="200" />
