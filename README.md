@@ -8,7 +8,3 @@ Black Country New Road, Geese, Wednesday, Radiohead, Elliott Smith, Cameron Wint
 <br />
 -12/8/26 <br />
 im currently thinking about what i want to put on here. today i finally linked my domain to my github page, hello!
-
-<strong type="text/css">
-strong {color: #eeeeee;}
-</strong>
