@@ -1,7 +1,7 @@
 ## anything your heart desires
+                               <b> some of my favorite musical artists: </b>
 
-<img src="meidollarman.gif"> <b> some of my favorite musical artists: </b>
-
+<img src="meidollarman.gif" width=400> 
 <br />
 Black Country New Road, Geese, Wednesday, Radiohead, Elliott Smith, Cameron Winter,<br /> Neutral Milk Hotel, Car Seat Headrest, The Strokes, Black Midi, The Microphones
 <br /> <img src="images/speakersheadphones.png" width="200" />
